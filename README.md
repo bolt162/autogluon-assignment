@@ -8,7 +8,7 @@ This repository contains the required Google Colab notebooks and supporting mate
 | :--- | :--- | :--- |
 | **Colab Execution** | **Completed** | All `.ipynb` files are executed and checked in with full run output. |
 | **Full Run Output** | **Included** | Each Colab notebook (`.ipynb`) retains the full output of the execution, including logs, model results, and predictions. |
-| **Long Video Tutorial** | **Completed** | See the `video_tutorial/` folder or the links provided below. |
+| **Video Tutorial** | **Completed** | the links provided below. |
 | **Neat GitHub Organization** | **Completed** | Organized into logical directories as detailed above. |
 | **Executable Code** | **Verified** | All Colabs are confirmed to run successfully in a standard Google Colab environment. |
 
